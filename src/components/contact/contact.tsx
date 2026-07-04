@@ -168,10 +168,9 @@ export function ContactSection() {
             return;
         }
 
-        const endpoint = process.env.NEXT_PUBLIC_CONTACT_WEBHOOK;
-
         try {
-            setSending(true); const res = await fetch(process.env.NEXT_PUBLIC_CONTACT_WEBHOOK!, {
+            setSending(true);
+            const res = await fetch(process.env.NEXT_PUBLIC_CONTACT_WEBHOOK!, {
                 method: "POST",
                 headers: { "Content-Type": "text/plain;charset=utf-8" }, // simple = no preflight
                 body: JSON.stringify({
