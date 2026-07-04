@@ -19,8 +19,7 @@ const SAMPLE: Project[] = [
             "Integrated file uploads and knowledge grouping with search",
             "Reduced UI latency by ~30% via API + render optimizations",
         ],
-        cover: "/local/projects/probound.jpg",
-        links: [{ label: "View details", href: "#" }],
+        cover: "/local/projects/probound.svg",
     },
     {
         id: "indicina",
@@ -30,7 +29,12 @@ const SAMPLE: Project[] = [
         stack: ["React", "TypeScript", "Storybook", "AWS S3/Lambda"],
         summary:
             "Migrated to TS, built design system & dashboards; improved load time and maintainability across white-label portals.",
-        cover: "/local/projects/indicina.jpg",
+        highlights: [
+            "Launched a Storybook-based design system used across 4+ fintech products",
+            "Led migration of a large React codebase to TypeScript, cutting runtime bugs",
+            "Improved frontend performance ~30% via code-splitting and lazy loading",
+        ],
+        cover: "/local/projects/indicina.svg",
     },
     {
         id: "asac",
@@ -40,7 +44,12 @@ const SAMPLE: Project[] = [
         stack: ["React", "Tailwind", "A11y", "Apps Script"],
         summary:
             "Responsive microsite with RSVP to Google Sheets, photobook carousel, and AODA-conscious UI.",
-        cover: "/local/projects/asac.jpg",
+        highlights: [
+            "Built an accessible, AODA-conscious responsive microsite",
+            "Wired RSVP submissions to Google Sheets via Apps Script",
+            "Added a photobook carousel with keyboard and screen-reader support",
+        ],
+        cover: "/local/projects/asac.svg",
     },
 ];
 
@@ -54,12 +63,12 @@ export function Projects() {
     };
 
     return (
-        <section id="projects" className="relative py-16 md:py-24">
+        <section id="projects" className="relative py-14 md:py-16">
             {/* full-bleed gradient behind the section */}
             <div className="section-band" />
 
             <div className="container relative z-10">
-                <header className="mb-10 text-center">
+                <header className="mb-8 text-center">
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Selected Work</h2>
                     <p className="mt-2 text-muted-foreground">
                         A few projects that show my focus on usability, speed, and scale.

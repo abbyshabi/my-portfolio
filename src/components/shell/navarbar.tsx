@@ -9,6 +9,7 @@ import { Logo } from "@/components/shell/logo";
 // ...
 const NAV = [
     { href: "#about", label: "About" },
+    { href: "#projects", label: "Work" },
     { href: "#skills", label: "Skills" },
     { href: "#experience", label: "Experience" },
     { href: "#contact", label: "Let's talk" },

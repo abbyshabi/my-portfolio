@@ -217,12 +217,12 @@ export function ContactSection() {
                             onSubmit={onSubmit}
                             className="relative z-20 pointer-events-auto w-full space-y-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_12px_28px_rgba(2,6,23,0.06)] ring-1 ring-slate-100 dark:border-white/10 dark:bg-white/5 dark:ring-white/5"
                         >
-                            <Field name="name" label="Name" placeholder="I will like to know how to address you"
+                            <Field name="name" label="Name" placeholder="Your name"
                                 value={form.name} onChange={set('name')} error={fieldErrors.name} />
-                            <Field name="email" label="Email" type="email" placeholder="How can I reach you too?"
+                            <Field name="email" label="Email" type="email" placeholder="you@example.com"
                                 value={form.email} onChange={set('email')} error={fieldErrors.email} />
                             <Field name="message" label="Message" as="textarea"
-                                placeholder="Got an exciting opportunity or idea and want to collaborate? Tell me about it!"
+                                placeholder="Tell me about the opportunity or idea you'd like to collaborate on."
                                 rows={7} value={form.message} onChange={set('message')} error={fieldErrors.message} />
 
                             {/* honeypot */}

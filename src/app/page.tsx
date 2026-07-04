@@ -19,10 +19,11 @@ function Card({ title, children }: { title: string; children: React.ReactNode })
 
 export default function Page() {
   return (
-    <main className="container mx-auto space-y-10">
+    <main className="container mx-auto space-y-2">
       {/* Hero */}
       <Hero />
       <About />
+      <Projects />
       <Skills />
       <Experience />
       <ContactSection />

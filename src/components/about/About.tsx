@@ -27,14 +27,14 @@ function FeatureCard({
 
 export function About() {
   return (
-    <section id="about" className="relative py-20 ">
+    <section id="about" className="relative py-14 md:py-16">
       {/* One background only: handles light + dark */}
       {/* <SectionBg variant="b" /> */}
 
       <div className="container">
-        <h2 className="text-3xl md:text-5xl font-bold tracking-tight">About Me</h2>
+        <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-center">About Me</h2>
 
-        <div className="mt-10 grid gap-8 md:grid-cols-12 items-start">
+        <div className="mt-10 grid gap-8 md:grid-cols-12 items-center">
           <div className="md:col-span-6">
             <div className="rounded-2xl overflow-hidden shadow-soft">
               <Image
@@ -42,7 +42,7 @@ export function About() {
                 alt="Workspace with code editor on screen"
                 width={1280}
                 height={720}
-                className="h-full w-full object-cover aspect-[16/10]"
+                className="h-full w-full object-cover aspect-[16/11]"
               />
             </div>
           </div>

@@ -9,12 +9,12 @@ export function Hero() {
         <section id="home" className="relative py-16 md:py-20">
             {/* FULL-BLEED BACKGROUND */}
             <div className="pointer-events-none absolute inset-y-0 left-1/2 -z-10 w-[100vw] -translate-x-1/2">
-                {/* Light */}
-                <div className="h-[700px] bg-[oklch(0.94_0.045_100)] dark:hidden" />
+                {/* Light – clean white with subtle brand glows */}
+                <div className="h-full bg-[radial-gradient(55%_45%_at_20%_20%,rgba(56,189,248,.12),transparent_60%),radial-gradient(50%_40%_at_85%_35%,rgba(217,70,239,.10),transparent_60%),#ffffff] dark:hidden" />
 
                 {/* Dark – brighter, layered glows */}
 
-                <div className="hidden h-[700px] dark:block bg-[radial-gradient(60%_50%_at_20%_20%,rgba(56,189,248,.28),transparent_60%),radial-gradient(55%_45%_at_85%_35%,rgba(217,70,239,.26),transparent_60%),linear-gradient(180deg,#142238_0%,#122033_55%,#0d1627_100%)]" />
+                <div className="hidden h-full dark:block bg-[radial-gradient(60%_50%_at_20%_20%,rgba(56,189,248,.28),transparent_60%),radial-gradient(55%_45%_at_85%_35%,rgba(217,70,239,.26),transparent_60%),linear-gradient(180deg,#142238_0%,#122033_55%,#0d1627_100%)]" />
 
             </div>
 
@@ -59,7 +59,7 @@ export function Hero() {
                         experience.years = <span className="text-sky-700 dark:text-sky-300">7+</span>;
                     </div>
 
-                    <div className="mt-20">
+                    <div className="mt-10">
                         <Link
                             href="#projects"
                             className="inline-flex h-12 items-center rounded-full bg-primary px-6 text-sm font-semibold text-primary-foreground shadow hover:opacity-95"
