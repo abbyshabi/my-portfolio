@@ -168,11 +168,13 @@
 }
 
 
-/* Full-bleed dark gradient band for sections */
+/* Full-bleed band for sections */
 .section-band {
   position: absolute;
   inset: 0;
   z-index: -1;
+  /* Light mode: subtle gray wash so the section separates from the page */
+  background: oklch(0.97 0 0);
 }
 .dark .section-band {
   background:

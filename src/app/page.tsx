@@ -7,7 +7,7 @@ import { ContactSection } from "@/components/contact/contact";
 
 export default function Page() {
   return (
-    <main className="container mx-auto space-y-2">
+    <main className="container mx-auto">
       <Hero />
       <About />
       <Projects />
