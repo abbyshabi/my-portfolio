@@ -159,7 +159,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="relative isolate overflow-hidden py-20 pb-28 md:pb-24 transition-colors"
+      className="relative isolate overflow-hidden py-14 md:py-16 transition-colors"
       /* Set consistent heights once, per breakpoint */
       style={
         {

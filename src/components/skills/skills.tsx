@@ -9,18 +9,6 @@ const TOP = [
   "Storybook", "Testing (RTL/Jest)", "Performance", "CI/CD",
 ];
 
-function Bar({ value }: { value: number }) {
-  return (
-    <div className="h-2 w-full rounded-full bg-border/50 dark:bg-white/10">
-      <div
-        className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-fuchsia-400"
-        style={{ width: `${Math.max(0, Math.min(100, value))}%` }}
-        aria-hidden
-      />
-    </div>
-  );
-}
-
 function ChipIcon({ children }: { children: React.ReactNode }) {
   return (
     <span className="grid h-8 w-8 place-items-center rounded-lg bg-secondary text-secondary-foreground text-base leading-none">
@@ -89,29 +77,12 @@ export function Skills() {
         <div className="grid auto-rows-[1fr] gap-6 md:grid-cols-2 lg:grid-cols-3">
           {/* 1. Frontend frameworks */}
           <Card title="Frontend Frameworks" icon={<span>⚛️</span>}>
-            <div className="space-y-4">
-              <div>
-                <div className="mb-1 flex items-center justify-between text-sm">
-                  <span>React.js</span>
-                  <span className="text-xs text-muted-foreground">Expert</span>
-                </div>
-                <Bar value={92} />
-              </div>
-              <div>
-                <div className="mb-1 flex items-center justify-between text-sm">
-                  <span>TypeScript</span>
-                  <span className="text-xs text-muted-foreground">Advanced</span>
-                </div>
-                <Bar value={88} />
-              </div>
-              <div>
-                <div className="mb-1 flex items-center justify-between text-sm">
-                  <span>Next.js (App Router)</span>
-                  <span className="text-xs text-muted-foreground">Advanced</span>
-                </div>
-                <Bar value={85} />
-              </div>
-            </div>
+            <ul className="space-y-2 text-sm">
+              <Li>React — hooks, composition, performance patterns</Li>
+              <Li>TypeScript — strict types, generics, safe contracts</Li>
+              <Li>Next.js — App Router, RSC, static export</Li>
+              <Li>State &amp; data with Zustand and React Query / SWR</Li>
+            </ul>
           </Card>
 
           {/* 2. UI / Styling */}
