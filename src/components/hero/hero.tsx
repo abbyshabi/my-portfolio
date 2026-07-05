@@ -9,8 +9,8 @@ export function Hero() {
         <section id="home" className="relative py-16 md:py-20">
             {/* FULL-BLEED BACKGROUND */}
             <div className="pointer-events-none absolute inset-y-0 left-1/2 -z-10 w-[100vw] -translate-x-1/2">
-                {/* Light – clean white with subtle brand glows */}
-                <div className="h-full bg-[radial-gradient(55%_45%_at_20%_20%,rgba(56,189,248,.12),transparent_60%),radial-gradient(50%_40%_at_85%_35%,rgba(217,70,239,.10),transparent_60%),#ffffff] dark:hidden" />
+                {/* Light – warm band that separates the hero from the page */}
+                <div className="h-full bg-[oklch(0.94_0.045_100)] dark:hidden" />
 
                 {/* Dark – brighter, layered glows */}
 
