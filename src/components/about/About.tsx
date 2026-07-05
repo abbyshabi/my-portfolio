@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { SectionBg } from "../sectionBG"; // ensure casing matches the file
 
 function FeatureCard({
   icon,
@@ -28,9 +27,6 @@ function FeatureCard({
 export function About() {
   return (
     <section id="about" className="relative py-14 md:py-16">
-      {/* One background only: handles light + dark */}
-      {/* <SectionBg variant="b" /> */}
-
       <div className="container">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-center">About Me</h2>
 

@@ -1,14 +1,6 @@
 // src/components/skills/Skills.tsx
 "use client";
 
-const TOP = [
-  "React", "TypeScript", "Next.js", "Tailwind CSS", "Design systems", "Accessibility",
-  "React Query / SWR", "Zustand / Redux",
-  "Node.js", "Express / Nest", "PostgreSQL", "Prisma",
-  "Auth (JWT/OAuth)", "AWS", "Docker",
-  "Storybook", "Testing (RTL/Jest)", "Performance", "CI/CD",
-];
-
 function ChipIcon({ children }: { children: React.ReactNode }) {
   return (
     <span className="grid h-8 w-8 place-items-center rounded-lg bg-secondary text-secondary-foreground text-base leading-none">
@@ -23,14 +15,6 @@ function Li({ children }: { children: React.ReactNode }) {
       <span className="mt-0.5 text-emerald-600 dark:text-emerald-300/90">✔</span>
       <span className="text-foreground/80 dark:text-foreground/80">{children}</span>
     </li>
-  );
-}
-
-function Pill({ children }: { children: React.ReactNode }) {
-  return (
-    <span className="inline-flex items-center rounded-full border border-border bg-card/80 px-3 py-1 text-xs text-foreground/80 dark:border-white/10 dark:bg-white/5">
-      {children}
-    </span>
   );
 }
 
@@ -66,11 +50,6 @@ export function Skills() {
       <div className="container">
         <header className="mb-6 text-center">
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Technical Expertise</h2>
-
-          {/* Top skillset chips (optional) */}
-          <div className="mx-auto mt-4 flex max-w-5xl flex-wrap justify-center gap-2">
-            {/* {TOP.map((t) => <Pill key={t}>{t}</Pill>)} */}
-          </div>
         </header>
 
         {/* Equal-height cards */}
